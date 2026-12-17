@@ -1,0 +1,100 @@
+{
+  "records": [
+    {
+      "id": "ART-001",
+      "title": "Panela de Barro Preto",
+      "technique": "ceramics",
+      "material": "clay",
+      "region": "Southeast",
+      "year": 1988,
+      "photos": 6,
+      "copies": 3,
+      "condition": 92,
+      "description": "Black clay pot burnished with river stone, signed by the maker."
+    },
+    {
+      "id": "ART-002",
+      "title": "Rede de Renda de Bilro",
+      "technique": "lace",
+      "material": "cotton thread",
+      "region": "Northeast",
+      "year": 1975,
+      "photos": 4,
+      "copies": 2,
+      "condition": 84,
+      "description": "Bobbin lace hammock with geometric border pattern."
+    },
+    {
+      "id": "ART-003",
+      "title": "Viola de Cocho",
+      "technique": "luthiery",
+      "material": "",
+      "region": "Midwest",
+      "year": 1962,
+      "photos": 0,
+      "copies": 1,
+      "condition": 58,
+      "description": ""
+    },
+    {
+      "id": "ART-004",
+      "title": "Manto de Penas",
+      "technique": "featherwork",
+      "material": "feathers",
+      "region": "North",
+      "year": 1948,
+      "photos": 2,
+      "copies": 1,
+      "condition": 42,
+      "description": "Ceremonial feather mantle, fragile barbs."
+    },
+    {
+      "id": "ART-005",
+      "title": "Panela de barro preto",
+      "technique": "ceramics",
+      "material": "clay",
+      "region": "Southeast",
+      "year": 1988,
+      "photos": 1,
+      "copies": 1,
+      "condition": 90,
+      "description": "Duplicate entry from the old spreadsheet."
+    },
+    {
+      "id": "ART-006",
+      "title": "Cesto de Palha",
+      "technique": "basketry",
+      "material": "straw",
+      "region": "North",
+      "year": 2001,
+      "photos": 8,
+      "copies": 4,
+      "condition": 96,
+      "description": "Woven straw basket with dyed fibre bands."
+    },
+    {
+      "id": "ART-007",
+      "title": "Azulejo Pintado",
+      "technique": "ceramics",
+      "material": "glazed clay",
+      "region": "",
+      "year": 1995,
+      "photos": 3,
+      "copies": 2,
+      "condition": 98,
+      "description": "Hand-painted tile."
+    },
+    {
+      "id": "ART-008",
+      "title": "Escultura em Pedra-Sabao",
+      "technique": "stone carving",
+      "material": "soapstone",
+      "region": "Southeast",
+      "year": 1979,
+      "photos": 5,
+      "copies": 3,
+      "condition": 88,
+      "description": "Soapstone sculpture of a prophet figure."
+    }
+  ]
+}
