@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 528" font-family="sans-serif">
+<rect width="900" height="100%" fill="#1a1d10"/>
+<text x="40" y="48" font-size="26" font-weight="bold" fill="#f7f2ea">ARA 1357 — Craft Archive · preservation risk</text>
+<text x="40" y="96" font-size="16" fill="#e8dccb">Viola de Cocho</text>
+<rect x="340" y="76" width="284" height="26" rx="8" fill="#e2725b"/>
+<text x="636" y="96" font-size="16" font-weight="bold" fill="#f7f2ea">61.7</text>
+<text x="40" y="150" font-size="16" fill="#e8dccb">Manto de Penas</text>
+<rect x="340" y="130" width="284" height="26" rx="8" fill="#e2725b"/>
+<text x="636" y="150" font-size="16" font-weight="bold" fill="#f7f2ea">61.7</text>
+<text x="40" y="204" font-size="16" fill="#e8dccb">Panela de barro preto</text>
+<rect x="340" y="184" width="148" height="26" rx="8" fill="#b7c26a"/>
+<text x="500" y="204" font-size="16" font-weight="bold" fill="#f7f2ea">32.1</text>
+<text x="40" y="258" font-size="16" fill="#e8dccb">Rede de Renda de Bilro</text>
+<rect x="340" y="238" width="126" height="26" rx="8" fill="#e6d88a"/>
+<text x="478" y="258" font-size="16" font-weight="bold" fill="#f7f2ea">27.4</text>
+<text x="40" y="312" font-size="16" fill="#e8dccb">Azulejo Pintado</text>
+<rect x="340" y="292" width="79" height="26" rx="8" fill="#b7c26a"/>
+<text x="431" y="312" font-size="16" font-weight="bold" fill="#f7f2ea">17.1</text>
+<text x="40" y="366" font-size="16" fill="#e8dccb">Escultura em Pedra-Sabao</text>
+<rect x="340" y="346" width="68" height="26" rx="8" fill="#e6d88a"/>
+<text x="420" y="366" font-size="16" font-weight="bold" fill="#f7f2ea">14.8</text>
+<text x="40" y="420" font-size="16" fill="#e8dccb">Panela de Barro Preto</text>
+<rect x="340" y="400" width="52" height="26" rx="8" fill="#b7c26a"/>
+<text x="404" y="420" font-size="16" font-weight="bold" fill="#f7f2ea">11.2</text>
+<text x="40" y="474" font-size="16" fill="#e8dccb">Cesto de Palha</text>
+<rect x="340" y="454" width="31" height="26" rx="8" fill="#e6d88a"/>
+<text x="383" y="474" font-size="16" font-weight="bold" fill="#f7f2ea">6.8</text>
+</svg>
